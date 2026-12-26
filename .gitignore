@@ -1,0 +1,11 @@
+*
+!*.py
+!*.md
+!requirements.txt
+!config.json
+!weights.json
+!.gitignore
+!results/
+!results/*.png
+!results/metrics.csv
+!results/examples.csv

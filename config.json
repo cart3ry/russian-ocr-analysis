@@ -1,0 +1,1 @@
+{"seed":42,"test_fraction":0.2,"validation_fraction_of_rest":0.25,"alphas":[0.1,1,10,100],"height":48,"threshold":170,"source":"https://huggingface.co/datasets/Foximaz/russian_ocr_small/resolve/main/handwriting/test-00000.parquet"}
